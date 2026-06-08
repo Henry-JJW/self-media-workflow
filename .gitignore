@@ -1,0 +1,6 @@
+# deps / 渲染产物 / 系统杂物
+node_modules/
+out/
+.DS_Store
+*.mp4
+*.wav

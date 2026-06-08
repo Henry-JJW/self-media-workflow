@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<style>
+@font-face{font-family:'Geist';src:url('file:///Users/mac/.claude/skills/canvas-design/canvas-fonts/GeistMono-Regular.ttf');}
+@font-face{font-family:'GeistB';src:url('file:///Users/mac/.claude/skills/canvas-design/canvas-fonts/GeistMono-Bold.ttf');}
+@font-face{font-family:'Outfit';src:url('file:///Users/mac/.claude/skills/canvas-design/canvas-fonts/Outfit-Bold.ttf');}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#0c1320;--ink2:#111b2c;--line:#22324a;--mut:#7d8da6;--fg:#eef3fb;--grn:#46e08f;--grn2:#1f7d52;}
+body{width:1080px;height:1440px;background:
+  radial-gradient(1200px 700px at 78% -8%, #16243a 0%, rgba(20,32,52,0) 60%),
+  linear-gradient(168deg,#0c1320 0%, #0b1019 100%);
+  color:var(--fg);font-family:"PingFang SC","Hiragino Sans GB",sans-serif;overflow:hidden;position:relative}
+
+/* 背景节点图谱(淡) */
+.blueprint{position:absolute;inset:0;opacity:.5}
+.frame{position:absolute;inset:54px;border:1px solid var(--line);border-radius:2px}
+.tick{position:absolute;font-family:'Geist';font-size:14px;color:#3c4d68;letter-spacing:2px}
+
+.wrap{position:absolute;inset:54px;padding:62px 64px;display:flex;flex-direction:column}
+.kicker{font-family:'Geist';font-size:20px;letter-spacing:6px;color:var(--grn);text-transform:uppercase}
+.marker{position:absolute;top:62px;right:64px;font-family:'Geist';font-size:16px;color:var(--mut);text-align:right;line-height:1.7}
+
+.title{margin-top:auto}
+.eyebrow{font-family:'Geist';font-size:18px;letter-spacing:4px;color:var(--mut);margin-bottom:22px}
+h1{font-size:118px;font-weight:800;line-height:1.06;letter-spacing:1px}
+h1 .hl{position:relative;color:#fff}
+h1 .hl:after{content:"";position:absolute;left:-4px;right:-4px;bottom:10px;height:18px;background:var(--grn);opacity:.22;z-index:-1;border-radius:2px}
+.sub{margin-top:30px;font-size:31px;line-height:1.6;color:#c4d0e2;font-weight:400;max-width:760px}
+
+.rule{height:1px;background:linear-gradient(90deg,var(--grn) 0%, var(--line) 30%, var(--line) 100%);margin:46px 0 34px}
+
+.list{display:flex;flex-direction:column;gap:20px}
+.item{display:flex;align-items:baseline;gap:22px}
+.idx{font-family:'GeistB';font-size:22px;color:var(--grn);min-width:42px}
+.lab{font-size:32px;color:#e8eefa;font-weight:500}
+.lab b{font-weight:700}
+.note{font-family:'Geist';font-size:18px;color:var(--mut);margin-left:8px}
+
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;padding-top:40px}
+.brand{font-size:26px;color:#fff;font-weight:700}
+.brand span{display:block;font-family:'Geist';font-size:16px;color:var(--grn);letter-spacing:2px;margin-top:8px;font-weight:400}
+.cta{font-family:'Geist';font-size:18px;color:var(--mut);text-align:right;line-height:1.7}
+.cta b{color:#fff}
+</style></head>
+<body>
+  <svg class="blueprint" viewBox="0 0 1080 1440" preserveAspectRatio="none">
+    <defs>
+      <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+        <path d="M54 0H0V54" fill="none" stroke="#16243a" stroke-width="1"/>
+      </pattern>
+    </defs>
+    <rect width="1080" height="1440" fill="url(#grid)"/>
+    <!-- 节点图谱:决策拆解的隐喻 -->
+    <g stroke="#27405f" stroke-width="2" fill="none" opacity="0.9">
+      <path d="M150,210 L330,330"/>
+      <path d="M330,330 L300,520"/>
+      <path d="M330,330 L520,470"/>
+      <path d="M520,470 L760,400"/>
+      <path d="M760,400 L930,300"/>
+      <path d="M520,470 L560,650"/>
+    </g>
+    <!-- 唯一被点亮的绿色路径 -->
+    <g stroke="#46e08f" stroke-width="2.5" fill="none" opacity="0.85">
+      <path d="M150,210 L330,330 L520,470 L760,400"/>
+    </g>
+    <g fill="#1a2a40">
+      <circle cx="330" cy="330" r="7"/><circle cx="300" cy="520" r="6"/>
+      <circle cx="560" cy="650" r="6"/><circle cx="930" cy="300" r="6"/>
+    </g>
+    <g fill="#46e08f">
+      <circle cx="150" cy="210" r="7"/><circle cx="520" cy="470" r="8"/><circle cx="760" cy="400" r="8"/>
+    </g>
+  </svg>
+
+  <div class="frame"></div>
+  <div class="tick" style="left:70px;top:36px">FIG. 01 — DECISION PATH</div>
+  <div class="tick" style="right:70px;bottom:36px">企业 · 大模型 · 落地</div>
+
+  <div class="wrap">
+    <div class="kicker">Enterprise AI · Field Toolkit</div>
+    <div class="marker">TOOLKIT / v1<br>2026</div>
+
+    <div class="title">
+      <div class="eyebrow">一个大厂 AI 产品经理的实战沉淀</div>
+      <h1>企业大模型落地<br><span class="hl">避坑工具包</span></h1>
+      <div class="sub">把踩过的坑,做成拿来即填的模板、决策表与自查清单——不讲概念,照着用就行。</div>
+    </div>
+
+    <div class="rule"></div>
+
+    <div class="list">
+      <div class="item"><div class="idx">01</div><div class="lab"><b>30 条</b>落地自查清单<span class="note">含红黄绿自评</span></div></div>
+      <div class="item"><div class="idx">02</div><div class="lab">AI <b>需求拆解</b>模板<span class="note">+ 脱敏案例</span></div></div>
+      <div class="item"><div class="idx">03</div><div class="lab"><b>选型决策表</b><span class="note">API · 私有化 · SaaS · 自研</span></div></div>
+      <div class="item"><div class="idx">04</div><div class="lab"><b>ROI 速算</b> + 老板话术</div></div>
+      <div class="item"><div class="idx">05</div><div class="lab">附 <b>Claude skill 版</b><span class="note">让 AI 替你评估需求</span></div></div>
+    </div>
+
+    <div class="foot">
+      <div class="brand">大模型落地笔记<span>A BIG-TECH AI PM</span></div>
+      <div class="cta">关注后私信<br><b>「落地」</b>免费领取</div>
+    </div>
+  </div>
+</body></html>

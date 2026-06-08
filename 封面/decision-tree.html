@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<style>
+  html,body{margin:0;background:#ffffff;font-family:-apple-system,"PingFang SC",sans-serif}
+  .card{width:1320px;margin:0 auto;padding:48px 56px 40px}
+  .kicker{font-size:18px;color:#3fae6a;font-weight:700;letter-spacing:1px;margin-bottom:6px}
+  h1{font-size:38px;margin:0 0 4px;color:#16202a}
+  .sub{font-size:18px;color:#6a737d;margin-bottom:28px}
+  .mermaid{display:flex;justify-content:center}
+  .foot{margin-top:28px;font-size:15px;color:#9aa3b2;text-align:right}
+  .brand{color:#16202a;font-weight:700}
+</style></head>
+<body>
+  <div class="card">
+    <div class="kicker">企业大模型落地 · 选型决策</div>
+    <h1>API / 私有化 / SaaS / 自研,到底选哪个?</h1>
+    <div class="sub">先问 3 个问题,选对路线,少烧几十万</div>
+    <pre class="mermaid">
+flowchart TD
+    A[要落地一个大模型场景] --> B{数据能不能出公司/上公网?}
+    B -->|绝对不行·强合规| C{团队有 GPU 和算法能力吗?}
+    C -->|有| D[私有化部署开源模型]
+    C -->|没有| E[找私有化交付的厂商<br/>或专网/政务云方案]
+    B -->|可以·脱敏后可上云| F{这是不是你的核心差异化能力?}
+    F -->|不是·通用功能| G{有现成 SaaS 直接满足吗?}
+    G -->|有| H[买 SaaS·最快最省心]
+    G -->|没有·要定制| I[调公网大模型 API<br/>自己拼业务逻辑]
+    F -->|是·吃饭的本事| J{量级大到自研更划算?}
+    J -->|否| I
+    J -->|是·超大规模| K[考虑自研/精调<br/>慎重·成本最高]
+    classDef rec fill:#dff5e6,stroke:#3fae6a,stroke-width:2px,color:#0f3d22;
+    class H,I rec;
+    </pre>
+    <div class="foot">完整《企业大模型落地避坑工具包》· <span class="brand">关注后私信「落地」领取</span></div>
+  </div>
+<script>
+  mermaid.initialize({startOnLoad:true,theme:'base',themeVariables:{
+    primaryColor:'#eef4ff',primaryTextColor:'#16202a',primaryBorderColor:'#5b7cff',
+    lineColor:'#5b7cff',fontSize:'17px',fontFamily:'-apple-system,PingFang SC,sans-serif'},
+    flowchart:{curve:'basis',nodeSpacing:48,rankSpacing:52,padding:16}});
+</script>
+</body></html>
